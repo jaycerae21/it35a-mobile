@@ -1,15 +1,38 @@
-import { IonButton } from '@ionic/react';
+import { IonButton, IonToast } from '@ionic/react';
 import './ExploreContainer.css';
 
-interface ContainerProps { }
+
+type ContainerProps = object
+
 
 const ExploreContainer: React.FC<ContainerProps> = () => {
   return (
     <div id="container">
-       <IonButton expand="block">Block</IonButton>
-      <IonButton expand="full">Full</IonButton>
+
+
+      <div className="card">
+        <h2>Welcome </h2>
+        <p>This is your Ionic app interface</p>
+
+
+        <IonButton id="open-toast" expand="block" shape="round">
+          Open
+        </IonButton>
+      </div>
+
+
+      <IonToast
+        trigger="open-toast"
+        position="top"
+        message="Surprise! I'm Jayce Rae Ayson"
+        duration={500}>
+      </IonToast>
+
+
     </div>
+   
   );
 };
+
 
 export default ExploreContainer;
