@@ -1,8 +1,6 @@
 import { IonButtons, IonContent, IonHeader, IonMenuButton, IonPage, IonTitle, IonToolbar } from '@ionic/react';
 
 
-
-
 const Page2: React.FC = () => {
   return (
     <IonPage>
@@ -24,6 +22,5 @@ const Page2: React.FC = () => {
     </IonPage>
   );
 };
-
 
 export default Page2;

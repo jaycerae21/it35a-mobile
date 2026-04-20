@@ -1,8 +1,6 @@
 import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
 
 
-
-
 const Template: React.FC = () => {
   return (
     <IonPage>
@@ -21,6 +19,5 @@ const Template: React.FC = () => {
     </IonPage>
   );
 };
-
 
 export default Template;

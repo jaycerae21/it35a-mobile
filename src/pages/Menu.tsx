@@ -6,17 +6,13 @@ import Page1 from './Page1';
 import Page2 from './Page2';
 
 
-
-
 const Menu: React.FC = () => {
-
 
   const path = [
     {name:'Home', url:'/app/home',icon:homeOutline},
-    {name:'Home', url:'/app/page1',icon:information},
-    {name:'Home', url:'/app/page2',icon:settingsOutline}
+    {name:'Page1', url:'/app/page1',icon:information},
+    {name:'Page2', url:'/app/page2',icon:settingsOutline}
   ]
-
 
   return (
     <IonPage>
@@ -28,9 +24,8 @@ const Menu: React.FC = () => {
           </IonToolbar>
         </IonHeader>
 
-
         <IonContent>
-         
+          
           {path.map((item,index) => (
             <IonMenuToggle key={index}>
               <IonItem routerLink={item.url} routerDirection="forward">
@@ -40,25 +35,20 @@ const Menu: React.FC = () => {
             </IonMenuToggle>
           ))}
 
-
           <IonButton routerLink="/" routerDirection="back" expand="full">
            <IonIcon icon={logOutOutline} slot="start"></IonIcon>
           Logout
           </IonButton>
 
-
         </IonContent>
 
-
       </IonMenu>
-
 
       <IonRouterOutlet id="main">
           <Route exact path="/app/home" component={Home} />
           <Route exact path="/app">
             <Redirect to="/app/home" />
           </Route>
-
 
           <Route exact path="/app/page1" component={Page1} />
           <Route exact path="/app/page2" component={Page2} />
@@ -67,6 +57,5 @@ const Menu: React.FC = () => {
     </IonPage>
   );
 };
-
 
 export default Menu;
